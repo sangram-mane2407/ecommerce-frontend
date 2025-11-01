@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | MyShop</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/product.css">
+</head>
+<body>
+ <!-- ✅ Same Header as index.html -->
+<header class="header">
+  <div class="logo">🛍️ MyShop</div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="search-cart">
+    <div class="search-box">
+      <input type="text" placeholder="Search products..." />
+      <button><img src="assets/search.png" alt="Search"></button>
+    </div>
+    <img src="assets/cart.png" alt="Cart" class="cart-icon">
+  </div>
+</header>
+<!-- Product Detail Section -->
+<section class="product-detail">
+  <div class="product-images">
+    <img id="mainImage" src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg" alt="Product Image">
+    <div class="zoom-lens" id="zoomLens"></div>
+  </div>
+
+  <div class="product-info">
+    <h2 id="productTitle">Stylish Leather Bag</h2>
+    <p id="productDescription">
+      Premium-quality leather bag with a sleek, modern design perfect for work or travel.
+    </p>
+
+    <div class="variation-selectors">
+      <label for="size">Size:</label>
+      <select id="size">
+        <option value="S">Small</option>
+        <option value="M" selected>Medium</option>
+        <option value="L">Large</option>
+      </select>
+
+      <label for="color">Color:</label>
+      <select id="color">
+        <option value="black" selected>Black</option>
+        <option value="brown">Brown</option>
+        <option value="gray">Gray</option>
+      </select>
+    </div>
+
+    <p class="price">Price: ₹<span id="productPrice">2999</span></p>
+
+    <div class="quantity-selector">
+      <button id="decreaseQty">−</button>
+      <input type="number" id="quantity" value="1" min="1" max="10" readonly>
+      <button id="increaseQty">+</button>
+    </div>
+
+    <p class="total-price">Total: ₹<span id="totalPrice">2999</span></p>
+
+    <button class="add-to-cart">Add to Cart 🛒</button>
+    <p id="successMessage" class="hidden">✅ Added to cart successfully!</p>
+  </div>
+</section>
+
+<script src="scripts/product.js"></script>
+
+
+  <!-- Product Detail Section -->
+  <section id="product-detail" class="product-detail">
+    <div class="loader" id="loader">Loading product details...</div>
+  </section>
+
+  <script src="scripts/product.js"></script>
+</body>
+</html>

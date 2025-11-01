@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Website</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="logo">ShopCart</div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="right-icons">
+      <div class="search-container">
+        <input type="text" placeholder="Search..." />
+        <button><img src="assets/Search.webp" alt="search" loading="lazy"></button>
+      </div>
+
+      <!-- ✅ Single working cart icon -->
+      <div class="cart-icon" id="view-cart">
+        <img src="assets/Cart.webp" alt="cart" loading="lazy" />
+        <span class="badge" id="cart-count">0</span>
+      </div>
+    </div>
+
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <!-- ✅ Hero Section (with responsive, lazy-loaded background image) -->
+  <section class="hero">
+    <picture>
+      <!-- Modern format first -->
+      <source srcset="assets/hero-bg.webp" type="image/webp">
+      <!-- Fallback for older browsers -->
+      <img src="assets/hero-bg.jpg" alt="Sale banner" class="hero-bg" loading="lazy">
+    </picture>
+    <div class="hero-content">
+      <h1 class="fade-in">Biggest Sale of the Year!</h1>
+      <p class="fade-in">Up to 50% off on selected items</p>
+      <button class="cta-btn fade-in">Shop Now</button>
+    </div>
+  </section>
+
+  <!-- Product Grid Section -->
+  <section class="product-section">
+    <h2>Featured Products</h2>
+    <div id="product-list" class="product-grid"></div>
+  </section>
+
+  <!-- Loader -->
+  <div id="loader" class="loader">Loading products...</div>
+
+  <!-- Scripts -->
+  <script src="scripts/app.js"></script>
+
+</body>
+</html>

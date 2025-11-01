@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart | ShopCart</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/cart.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">ShopCart</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#product-list">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="right-icons">
+      <div class="cart-icon">
+        <img src="assets/cart.png" alt="cart" />
+        <span id="cart-count" class="badge">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart-page">
+    <h2>Your Shopping Cart</h2>
+
+    <div id="cart-container" class="cart-container"></div>
+
+    <div class="cart-summary">
+      <h3>Total: ₹ <span id="cart-total">0.00</span></h3>
+      <div class="cart-buttons">
+        <button onclick="continueShopping()">Continue Shopping</button>
+        <button id="checkout-btn" disabled>Proceed to Checkout</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="scripts/cart.js"></script>
+</body>
+</html>
